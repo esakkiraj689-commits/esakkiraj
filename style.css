@@ -1291,7 +1291,136 @@ svg {
   border-radius: 999px;
 }
 
-/* ================= 6. CONTACT SECTION ================= */
+/* ================= 6. CERTIFICATIONS SECTION ================= */
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.cert-card {
+  padding: 1.85rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.cert-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: var(--gradient-main);
+  opacity: 0.65;
+  transition: opacity var(--transition-fast);
+}
+
+.cert-card:hover {
+  transform: translateY(-6px);
+}
+
+.cert-card:hover::before {
+  opacity: 1;
+}
+
+.cert-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.15rem;
+}
+
+.cert-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  background: var(--gradient-soft);
+  border: 1px solid rgba(99, 102, 241, 0.28);
+  color: var(--accent-cyan);
+}
+
+.cert-badge {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(168, 85, 247, 0.14);
+  border: 1px solid rgba(168, 85, 247, 0.32);
+  color: #e9d5ff;
+}
+
+.cert-title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}
+
+.cert-issuer {
+  font-size: 0.85rem;
+  color: var(--accent-cyan);
+  margin-bottom: 0.85rem;
+}
+
+.cert-desc {
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+  margin-bottom: 1.25rem;
+  flex: 1;
+}
+
+.cert-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1.35rem;
+}
+
+.cert-tags span {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: #cbd5e1;
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid var(--border-subtle);
+  padding: 0.26rem 0.65rem;
+  border-radius: 999px;
+}
+
+.cert-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.cert-id {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.cert-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--accent-cyan);
+  transition: color var(--transition-fast), transform var(--transition-fast);
+}
+
+.cert-link:hover {
+  color: #e2e8f0;
+  transform: translateX(2px);
+}
+
+/* ================= 7. CONTACT SECTION ================= */
 .contact-grid {
   display: grid;
   grid-template-columns: 0.92fr 1.08fr;
@@ -1735,7 +1864,8 @@ a.method-value:hover {
     min-height: auto;
   }
 
-  .skills-grid {
+  .skills-grid,
+  .certifications-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -1793,6 +1923,7 @@ a.method-value:hover {
   }
 
   .skills-grid,
+  .certifications-grid,
   .projects-grid,
   .form-row {
     grid-template-columns: 1fr;

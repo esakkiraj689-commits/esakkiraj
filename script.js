@@ -403,7 +403,7 @@ function showToast(message) {
 
 function initCopyEmail() {
   const copyBtn = document.getElementById("copyEmailBtn");
-  const email = "esakkiraj.dev@example.com";
+  const email = "esakkiraj689@gmail.com";
 
   if (!copyBtn) return;
 
@@ -425,7 +425,7 @@ function initCopyEmail() {
         copyBtn.textContent = "Copy";
       }, 2000);
     } catch {
-      showToast("Copy failed — please use esakkiraj.dev@example.com");
+      showToast("Copy failed — please use esakkiraj689@gmail.com");
     }
   });
 }
