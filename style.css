@@ -984,6 +984,21 @@ svg {
   color: #c084fc;
 }
 
+.java-icon {
+  background: rgba(56, 189, 248, 0.14);
+  color: #38bdf8;
+}
+
+.c-icon {
+  background: rgba(59, 130, 246, 0.15);
+  color: #93c5fd;
+}
+
+.cpp-icon {
+  background: rgba(139, 92, 246, 0.16);
+  color: #a78bfa;
+}
+
 .skill-percent {
   font-family: var(--font-mono);
   font-size: 0.9rem;
